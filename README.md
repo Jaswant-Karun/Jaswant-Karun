@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi there, I'm Jaswant Karun S A
+🎓 Computer Science & Business Systems student at KPRIET  
+📌 Passionate about building real-world tech
+## 🔍 About Me
+I am highly motivated Computer Science and Business Systems student with a strong passion for cloud computing and emerging technologies.  With hands-on project experience, solid skills in data structures, and problem-solving, I continuously strive to grow technically and personally.  
+I am currently preparing for AWS and Azure certifications to deepen my cloud expertise, supported by strong communication and abilities.  
+I love solving meaningful problems in areas like education, healthcare, automation, and sustainability.
+## ⭐ Career Objective
+I Enjoy Fusing Technology with Business Systems, Since I am an Engineer for Business Systems and Computer Science.  
+I want to use Technology to improve my Business Skills and use it to offer Innovative ideas using Technology.
+## 🏆 Achievements  
+- Best Student Award of First Year (2025)
+- Academic Topper in Semester II
+- Best Prompt Innovator in Prompt Engineering (2025)
+## 🚀 Featured Projects
+- Smart Classroom and Timetable Scheduler
+- Parental Control Application
+- Snake Game (Mini Project)
+- Student Attendance Tracker
+## 🔗 Let’s Connect
+www.linkedin.com/in/jaswant-karun-abb63b376  
 
-<!--
-**Jaswant-Karun/Jaswant-Karun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Thanks for visiting my profile! I'm always open to collaboration, learning, and building cool things together

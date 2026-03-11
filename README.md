@@ -12,6 +12,7 @@ I want to use Technology to improve my Business Skills and use it to offer Innov
 - Best Student Award of First Year (2025)
 - Academic Topper in Semester II
 - Best Prompt Innovator in Prompt Engineering (2025)
+- Academic Topper Award (2026)
 ## 🚀 Featured Projects
 - Smart Classroom and Timetable Scheduler
 - Parental Control Application

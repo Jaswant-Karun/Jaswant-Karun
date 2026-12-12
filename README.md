@@ -1,16 +1,17 @@
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Jaswant-Karun/Jaswant-Karun/main/dark.svg">
 
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Jaswant-Karun/Jaswant-Karun/main/light.svg">
-
+<p align="center">
   <img
-    alt="Jaswant Karun S A - AI-Powered Full-Stack Developer"
-    src="https://raw.githubusercontent.com/Jaswant-Karun/Jaswant-Karun/main/light.svg">
-</picture>
+    src="./dark.svg#gh-dark-mode-only"
+    alt="Jaswant Karun - Dark Mode Animated Profile Banner"
+    width="100%"
+  />
+  <img
+    src="./light.svg#gh-light-mode-only"
+    alt="Jaswant Karun - Light Mode Animated Profile Banner"
+    width="100%"
+  />
+</p>
+
 
 # 👋 Hi there, I'm Jaswant Karun S A
 🎓 Computer Science & Business Systems student at KPRIET  

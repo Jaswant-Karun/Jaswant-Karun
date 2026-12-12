@@ -108,37 +108,53 @@ I enjoy fusing **computer science engineering with business systems thinking**â€
 ## GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Jaswant-Karun&show_icons=true&hide_border=true&bg_color=0A101F&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0#gh-dark-mode-only"
-    alt="Jaswant Karun GitHub Statistics (Dark)"
-    height="168"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Jaswant-Karun&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0891B2&icon_color=7C3AED&text_color=0F172A#gh-light-mode-only"
-    alt="Jaswant Karun GitHub Statistics (Light)"
-    height="168"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaswant-Karun&layout=compact&hide_border=true&bg_color=0A101F&title_color=22D3EE&text_color=E2E8F0#gh-dark-mode-only"
-    alt="Most Used Languages (Dark)"
-    height="168"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaswant-Karun&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0891B2&text_color=0F172A#gh-light-mode-only"
-    alt="Most Used Languages (Light)"
-    height="168"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=Jaswant-Karun&show_icons=true&hide_border=true&bg_color=0A101F&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats.vercel.app/api?username=Jaswant-Karun&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0891B2&icon_color=7C3AED&text_color=0F172A"
+    />
+    <img
+      alt="Jaswant Karun GitHub Statistics"
+      src="https://github-readme-stats.vercel.app/api?username=Jaswant-Karun&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0891B2&icon_color=7C3AED&text_color=0F172A"
+      height="168"
+    />
+  </picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaswant-Karun&layout=compact&hide_border=true&bg_color=0A101F&title_color=22D3EE&text_color=E2E8F0"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaswant-Karun&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0891B2&text_color=0F172A"
+    />
+    <img
+      alt="Most Used Languages"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaswant-Karun&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0891B2&text_color=0F172A"
+      height="168"
+    />
+  </picture>
 </p>
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=Jaswant-Karun&hide_border=true&background=0A101F&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideNums=E2E8F0&currStreakNum=E2E8F0&dates=94A3B8&sideLabels=94A3B8#gh-dark-mode-only"
-    alt="GitHub Streak Stats (Dark)"
-  />
-  <img
-    src="https://streak-stats.demolab.com/?user=Jaswant-Karun&hide_border=true&background=F8FAFC&ring=0891B2&fire=7C3AED&currStreakLabel=0891B2&sideNums=0F172A&currStreakNum=0F172A&dates=475569&sideLabels=475569#gh-light-mode-only"
-    alt="GitHub Streak Stats (Light)"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://streak-stats.demolab.com/?user=Jaswant-Karun&hide_border=true&background=0A101F&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideNums=E2E8F0&currStreakNum=E2E8F0&dates=94A3B8&sideLabels=94A3B8"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://streak-stats.demolab.com/?user=Jaswant-Karun&hide_border=true&background=F8FAFC&ring=0891B2&fire=7C3AED&currStreakLabel=0891B2&sideNums=0F172A&currStreakNum=0F172A&dates=475569&sideLabels=475569"
+    />
+    <img
+      alt="GitHub Streak Stats"
+      src="https://streak-stats.demolab.com/?user=Jaswant-Karun&hide_border=true&background=F8FAFC&ring=0891B2&fire=7C3AED&currStreakLabel=0891B2&sideNums=0F172A&currStreakNum=0F172A&dates=475569&sideLabels=475569"
+    />
+  </picture>
 </p>
 
 ---
@@ -146,16 +162,21 @@ I enjoy fusing **computer science engineering with business systems thinking**â€
 ## GitHub Contribution Activity
 
 <p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jaswant-Karun&theme=tokyonight#gh-dark-mode-only"
-    alt="GitHub Contribution Activity & Summary (Dark)"
-    width="100%"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jaswant-Karun&theme=default#gh-light-mode-only"
-    alt="GitHub Contribution Activity & Summary (Light)"
-    width="100%"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jaswant-Karun&bg_color=0A101F&color=E2E8F0&line=22D3EE&point=A78BFA&area=true&area_color=22D3EE&title_color=22D3EE&hide_border=true"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jaswant-Karun&bg_color=F8FAFC&color=0F172A&line=0891B2&point=7C3AED&area=true&area_color=0891B2&title_color=0891B2&hide_border=true"
+    />
+    <img
+      alt="GitHub Contribution Activity Graph"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jaswant-Karun&bg_color=F8FAFC&color=0F172A&line=0891B2&point=7C3AED&area=true&area_color=0891B2&title_color=0891B2&hide_border=true"
+      width="100%"
+    />
+  </picture>
 </p>
 
 <p align="center">

@@ -66,8 +66,18 @@ I enjoy fusing **computer science engineering with business systems thinking**�
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Jaswant-Karun/TerraGuard-AI">TerraGuard-AI</a></h3>
-      <p>Real-time urban &amp; environmental risk intelligence platform that monitors environmental telemetry, detects anomalies, predicts climate threats, and supports proactive disaster prevention.</p>
-      <p><strong>Stack:</strong> <code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Framer Motion</code> · <code>FastAPI</code> · <code>Python</code> · <code>Scikit-learn</code> · <code>MongoDB</code> · <code>Docker</code> · <code>Vercel</code> · <code>Render</code></p>
+      <p><em>Real-Time Environmental &amp; Urban Risk Intelligence</em></p>
+      <p>Monitors environmental telemetry, detects anomalies, predicts climate threats using geospatial analytics and ML models, and triggers automated disaster-prevention workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      </p>
       <p>
         <a href="https://github.com/Jaswant-Karun/TerraGuard-AI"><strong>Repository</strong></a> &nbsp;·&nbsp;
         <a href="https://terra-guard-ai-chi.vercel.app"><strong>Live Demo</strong></a>
@@ -75,8 +85,18 @@ I enjoy fusing **computer science engineering with business systems thinking**�
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Jaswant-Karun/BrandTrace-AI">BrandTrace-AI</a></h3>
-      <p>AI-powered brand protection and digital content intelligence control plane for detecting unauthorized brand usage, content infringement, and creator authenticity across verification workflows.</p>
-      <p><strong>Stack:</strong> <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Framer Motion</code> · <code>FastAPI</code> · <code>Python</code> · <code>MongoDB</code> · <code>Docker</code> · <code>Vercel</code> · <code>Render</code></p>
+      <p><em>Autonomous Brand Protection &amp; Governance Control Plane</em></p>
+      <p>Detects unauthorized brand usage, content infringement, and creator authenticity across multimodal verification and compliance workflows powered by intelligent agents.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      </p>
       <p>
         <a href="https://github.com/Jaswant-Karun/BrandTrace-AI"><strong>Repository</strong></a> &nbsp;·&nbsp;
         <a href="https://brand-trace-ai-dun.vercel.app"><strong>Live Demo</strong></a>
@@ -86,8 +106,18 @@ I enjoy fusing **computer science engineering with business systems thinking**�
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Jaswant-Karun/BoliKhata-AI">BoliKhata-AI</a></h3>
-      <p>Voice-first digital credit (<em>udhaar</em>) and repayment ledger platform tailored for small merchants, kirana shopkeepers, and street vendors.</p>
-      <p><strong>Stack:</strong> <code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Framer Motion</code> · <code>FastAPI</code> · <code>Python</code> · <code>MongoDB</code> · <code>Docker</code> · <code>Vercel</code></p>
+      <p><em>Voice-First Merchant Credit &amp; Repayment Ledger</em></p>
+      <p>Enables small merchants and kirana shopkeepers to record <em>udhaar</em> (credit) and repayments via natural speech with confirmation previews and verified balance tracking.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      </p>
       <p>
         <a href="https://github.com/Jaswant-Karun/BoliKhata-AI"><strong>Repository</strong></a> &nbsp;·&nbsp;
         <a href="https://boli-khata-ai.vercel.app"><strong>Live Demo</strong></a>
@@ -95,8 +125,18 @@ I enjoy fusing **computer science engineering with business systems thinking**�
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Jaswant-Karun/TRUSTLENS-AI">TRUSTLENS-AI</a></h3>
-      <p>Multilingual digital fraud intelligence and automated cyber triage platform combining scam text classification, phishing URL detection, and threat investigation graphs.</p>
-      <p><strong>Stack:</strong> <code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>FastAPI</code> · <code>Python</code> · <code>PyTorch</code> · <code>Hugging Face</code> · <code>Scikit-learn</code> · <code>MongoDB</code></p>
+      <p><em>Multilingual Digital Fraud &amp; Cyber Triage Platform</em></p>
+      <p>Combines multilingual scam classification, zero-hop phishing URL detection, HDBSCAN campaign clustering, and interactive investigation graphs with STIX 2.1 reporting.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      </p>
       <p>
         <a href="https://github.com/Jaswant-Karun/TRUSTLENS-AI"><strong>Repository</strong></a>
       </p>

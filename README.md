@@ -1,3 +1,17 @@
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Jaswant-Karun/Jaswant-Karun/main/dark.svg">
+
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Jaswant-Karun/Jaswant-Karun/main/light.svg">
+
+  <img
+    alt="Jaswant Karun S A - AI-Powered Full-Stack Developer"
+    src="https://raw.githubusercontent.com/Jaswant-Karun/Jaswant-Karun/main/light.svg">
+</picture>
+
 # 👋 Hi there, I'm Jaswant Karun S A
 🎓 Computer Science & Business Systems student at KPRIET  
 📌 Passionate about building real-world tech

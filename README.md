@@ -13,27 +13,208 @@
 </p>
 
 
-# 👋 Hi there, I'm Jaswant Karun S A
-🎓 Computer Science & Business Systems student at KPRIET  
-📌 Passionate about building real-world tech
-## 🔍 About Me
-I am highly motivated Computer Science and Business Systems student with a strong passion for cloud computing and emerging technologies.  With hands-on project experience, solid skills in data structures, and problem-solving, I continuously strive to grow technically and personally.  
-I am currently preparing for AWS and Azure certifications to deepen my cloud expertise, supported by strong communication and abilities.  
-I love solving meaningful problems in areas like education, healthcare, automation, and sustainability.
-## ⭐ Career Objective
-I Enjoy Fusing Technology with Business Systems, Since I am an Engineer for Business Systems and Computer Science.  
-I want to use Technology to improve my Business Skills and use it to offer Innovative ideas using Technology.
-## 🏆 Achievements  
-- Best Student Award of First Year (2025)
-- Academic Topper in Semester II
-- Best Prompt Innovator in Prompt Engineering (2025)
-- Academic Topper Award (2026)
-## 🚀 Featured Projects
-- Smart Classroom and Timetable Scheduler
-- Parental Control Application
-- Snake Game (Mini Project)
-- Student Attendance Tracker
-## 🔗 Let’s Connect
-www.linkedin.com/in/jaswant-karun-abb63b376  
+<p align="center">
+  <img
+    src="./dark.svg#gh-dark-mode-only"
+    alt="Jaswant Karun - Dark Mode Animated Profile Banner"
+    width="100%"
+  />
+  <img
+    src="./light.svg#gh-light-mode-only"
+    alt="Jaswant Karun - Light Mode Animated Profile Banner"
+    width="100%"
+  />
+</p>
 
-Thanks for visiting my profile! I'm always open to collaboration, learning, and building cool things together
+<h1 align="center">Jaswant Karun S A</h1>
+
+<p align="center">
+  <strong>AI-Powered Full-Stack Developer</strong> · Coimbatore, India<br/>
+  <sub>Designing intelligent full-stack systems that turn applied AI and clean architecture into practical products.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Jaswant-Karun">
+    <img src="https://img.shields.io/badge/GitHub-Jaswant--Karun-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/jaswant-karun-s-a-abb63b376">
+    <img src="https://img.shields.io/badge/LinkedIn-Jaswant_Karun_S_A-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+---
+
+## About Me
+
+I am an **AI-Powered Full-Stack Developer** and **Computer Science and Business Systems** undergraduate at **KPR Institute of Engineering and Technology** (`2024–2028`), based in **Coimbatore, India**.
+
+I enjoy fusing **computer science engineering with business systems thinking**—building end-to-end web platforms, backend APIs, and applied AI workflows that solve real-world problems across **sustainability, brand governance, digital trust, accessibility, education, and healthcare**.
+
+---
+
+## Current Focus & What I'm Learning
+
+- **AI-Powered Product Development:** Building production-oriented systems combining LLMs, RAG pipelines, NLP/ML inference, and automated agentic workflows.
+- **Full-Stack Engineering:** Architecting responsive React/Next.js frontends backed by scalable FastAPI and Node.js services.
+- **Cloud & DevOps:** Containerizing workloads with Docker, automating delivery with GitHub Actions, deploying on Vercel/Render/AWS, and preparing for **AWS and Azure** cloud certifications.
+- **UI/UX Design:** Crafting clean, accessible, data-rich interfaces that make complex AI insights immediately actionable.
+
+---
+
+## Technical Skills & Technology Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Programming Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Frontend Development** | ![React.js](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) |
+| **Backend Development** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-22D3EE?style=flat-square&logo=fastapi&logoColor=black) |
+| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black) |
+| **AI & Machine Learning** | ![LLMs](https://img.shields.io/badge/LLMs-7C3AED?style=flat-square&logo=openai&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![RAG](https://img.shields.io/badge/RAG-0891B2?style=flat-square&logo=databricks&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
+| **Cloud & DevOps** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=black) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) |
+
+---
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jaswant-Karun/TerraGuard-AI">TerraGuard-AI</a></h3>
+      <p>Real-time urban &amp; environmental risk intelligence platform that monitors environmental telemetry, detects anomalies, predicts climate threats, and supports proactive disaster prevention.</p>
+      <p><strong>Stack:</strong> Next.js, React, TypeScript, Tailwind CSS, Framer Motion, FastAPI, Python, Scikit-learn, MongoDB, Docker, Vercel, Render</p>
+      <p>
+        <a href="https://github.com/Jaswant-Karun/TerraGuard-AI"><strong>Repository</strong></a> ·
+        <a href="https://terra-guard-ai-chi.vercel.app"><strong>Live Demo</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jaswant-Karun/BrandTrace-AI">BrandTrace-AI</a></h3>
+      <p>AI-powered brand protection and digital content intelligence control plane for detecting unauthorized brand usage, content infringement, and creator authenticity across verification workflows.</p>
+      <p><strong>Stack:</strong> React, TypeScript, Tailwind CSS, Framer Motion, FastAPI, Python, MongoDB, Docker, Vercel, Render</p>
+      <p>
+        <a href="https://github.com/Jaswant-Karun/BrandTrace-AI"><strong>Repository</strong></a> ·
+        <a href="https://brand-trace-ai-dun.vercel.app"><strong>Live Demo</strong></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jaswant-Karun/BoliKhata-AI">BoliKhata-AI</a></h3>
+      <p>Voice-first digital credit (<em>udhaar</em>) and repayment ledger platform tailored for small merchants, kirana shopkeepers, and street vendors.</p>
+      <p><strong>Stack:</strong> Next.js, React, TypeScript, Framer Motion, FastAPI, Python, MongoDB, Docker, Vercel</p>
+      <p>
+        <a href="https://github.com/Jaswant-Karun/BoliKhata-AI"><strong>Repository</strong></a> ·
+        <a href="https://boli-khata-ai.vercel.app"><strong>Live Demo</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jaswant-Karun/TRUSTLENS-AI">TRUSTLENS-AI</a></h3>
+      <p>Multilingual digital fraud intelligence and automated cyber triage platform combining scam text classification, phishing URL detection, and threat investigation graphs.</p>
+      <p><strong>Stack:</strong> Next.js, React, TypeScript, Tailwind CSS, FastAPI, Python, PyTorch, Hugging Face, Scikit-learn, MongoDB</p>
+      <p>
+        <a href="https://github.com/Jaswant-Karun/TRUSTLENS-AI"><strong>Repository</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Jaswant-Karun&show_icons=true&hide_border=true&bg_color=0A101F&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0#gh-dark-mode-only"
+    alt="Jaswant Karun GitHub Statistics (Dark)"
+    height="168"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Jaswant-Karun&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0891B2&icon_color=7C3AED&text_color=0F172A#gh-light-mode-only"
+    alt="Jaswant Karun GitHub Statistics (Light)"
+    height="168"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaswant-Karun&layout=compact&hide_border=true&bg_color=0A101F&title_color=22D3EE&text_color=E2E8F0#gh-dark-mode-only"
+    alt="Most Used Languages (Dark)"
+    height="168"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaswant-Karun&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0891B2&text_color=0F172A#gh-light-mode-only"
+    alt="Most Used Languages (Light)"
+    height="168"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=Jaswant-Karun&hide_border=true&background=0A101F&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideNums=E2E8F0&currStreakNum=E2E8F0&dates=94A3B8&sideLabels=94A3B8#gh-dark-mode-only"
+    alt="GitHub Streak Stats (Dark)"
+  />
+  <img
+    src="https://streak-stats.demolab.com/?user=Jaswant-Karun&hide_border=true&background=F8FAFC&ring=0891B2&fire=7C3AED&currStreakLabel=0891B2&sideNums=0F172A&currStreakNum=0F172A&dates=475569&sideLabels=475569#gh-light-mode-only"
+    alt="GitHub Streak Stats (Light)"
+  />
+</p>
+
+---
+
+## GitHub Contribution Activity
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jaswant-Karun&theme=tokyonight#gh-dark-mode-only"
+    alt="GitHub Contribution Activity & Summary (Dark)"
+    width="100%"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jaswant-Karun&theme=default#gh-light-mode-only"
+    alt="GitHub Contribution Activity & Summary (Light)"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Jaswant-Karun/Jaswant-Karun/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Jaswant-Karun/Jaswant-Karun/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Grid Snake Animation"
+      src="https://raw.githubusercontent.com/Jaswant-Karun/Jaswant-Karun/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
+</p>
+
+---
+
+## Education & Achievements
+
+- **B.Tech in Computer Science and Business Systems** (`2024–2028`)  
+  **KPR Institute of Engineering and Technology**, Coimbatore, India · **CGPA: 9.17**
+- **Honors & Awards:**
+  - Best Student Award of First Year (2025)
+  - Academic Topper in Semester II
+  - Best Prompt Innovator in Prompt Engineering (2025)
+  - Academic Topper Award (2026)
+
+---
+
+## Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Jaswant-Karun">
+    <img src="https://img.shields.io/badge/GitHub-Jaswant--Karun-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  </a>
+  <a href="https://www.linkedin.com/in/jaswant-karun-s-a-abb63b376">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Always open to building impactful AI-powered full-stack products, collaborating on ambitious engineering challenges, and shipping real-world software.</em>
+</p>

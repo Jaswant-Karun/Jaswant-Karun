@@ -1,18 +1,3 @@
-
-<p align="center">
-  <img
-    src="./dark.svg#gh-dark-mode-only"
-    alt="Jaswant Karun - Dark Mode Animated Profile Banner"
-    width="100%"
-  />
-  <img
-    src="./light.svg#gh-light-mode-only"
-    alt="Jaswant Karun - Light Mode Animated Profile Banner"
-    width="100%"
-  />
-</p>
-
-
 <p align="center">
   <img
     src="./dark.svg#gh-dark-mode-only"
